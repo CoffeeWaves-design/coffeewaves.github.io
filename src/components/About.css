@@ -1,0 +1,87 @@
+.about-section {
+  padding: 8rem 2rem;
+  background-color: #fff;
+  border-top: 2px dashed var(--accent-green);
+  border-bottom: 2px dashed var(--accent-green);
+  margin: 4rem 0;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.about-content h2 {
+  font-size: 3.5rem;
+  color: var(--brand-blue);
+  margin-bottom: 1.5rem;
+}
+
+.about-bio {
+  font-size: 1.8rem;
+  color: var(--text-dark);
+  line-height: 1.4;
+  margin-bottom: 2.5rem;
+  font-family: var(--font-heading);
+}
+
+.locations-box {
+  background-color: var(--bg-cream);
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(159, 194, 215, 0.15);
+}
+
+.locations-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--brand-blue-dark);
+}
+
+.location-list {
+  list-style: none;
+}
+
+.location-list li {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: var(--text-dark);
+}
+
+.location-list li a {
+  color: inherit;
+  text-decoration: none;
+  font-family: var(--font-body);
+}
+
+.location-list li a:hover {
+  text-decoration: underline;
+  color: var(--brand-blue-dark);
+}
+
+.about-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-logo {
+  max-width: 90%;
+  height: auto;
+  /* Next two lines 'remove' a white/light background from the image visually by blending it! */
+  mix-blend-mode: multiply;
+  filter: contrast(1.1);
+  animation: float 6s ease-in-out infinite;
+}
+
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
